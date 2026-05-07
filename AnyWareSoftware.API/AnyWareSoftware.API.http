@@ -1,0 +1,6 @@
+@AnyWareSoftware.API_HostAddress = http://localhost:5167
+
+GET {{AnyWareSoftware.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
